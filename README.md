@@ -1,13 +1,14 @@
-# James Burton portfolio website
+# James Burton portfolio (updated experience)
 
-## Publish
-1. Create a public GitHub repository called `jaburton.github.io` under the `jaburton` account.
-2. Upload **both** `index.html` and `James-Burton-CV.docx` into the root of the repository (README is optional).
-3. In repository Settings > Pages, select **Deploy from a branch**, `main`, `/ (root)`.
-4. The website should appear at `https://jaburton.github.io/` after deployment.
+## Publish updates to GitHub Pages
+1. Extract this ZIP.
+2. Open the `jaburton.github.io` repository on GitHub.
+3. Choose **Add file > Upload files**. Upload `index.html` and `James-Burton-CV.docx` to the root.
+4. Commit changes, replacing existing files. GitHub Pages will redeploy automatically if already configured.
+5. If not configured, go to **Settings > Pages**, choose **Deploy from a branch**, `main`, `/ (root)`.
 
-## Updating the CV
-Replace `James-Burton-CV.docx` with the newer version using **exactly the same filename**. Edit the CV/achievement sections in `index.html` to keep the on-page text in sync.
+## Updating content
+Edit `index.html` using GitHub's pencil icon. Replace `James-Burton-CV.docx` with the same filename for updated downloads.
 
-## Privacy and confidentiality
-The downloadable CV contains the original phone number, email and location. GitHub Pages is public, and the DOCX will be publicly downloadable. Review that information, project references, and business metrics for suitability before publishing.
+## Before publishing
+The Word CV contains personal contact details and the portfolio has commercially sensitive metrics from the CV. Check you are happy to disclose these publicly and that your employer permits it.
