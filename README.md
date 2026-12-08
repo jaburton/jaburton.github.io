@@ -12,3 +12,17 @@ Edit `index.html` using GitHub's pencil icon. Replace `James-Burton-CV.docx` wit
 
 ## Before publishing
 The Word CV contains personal contact details and the portfolio has commercially sensitive metrics from the CV. Check you are happy to disclose these publicly and that your employer permits it.
+
+
+### December 2026 update
+- Updated headline to **Product Owner | Technical Analyst** to reflect career direction without changing employment titles.
+- Reworded achievement cards to remove “CV-reported”, while retaining contribution-focused attribution.
+- Added a separate **Iceberg portfolio** section with 22 project/programme areas and eight documentation categories, alongside the existing six case studies and CV.
+- Preserved all existing `<details>` and `<summary>` elements and their chevron behaviour exactly as provided in `index (1).html`.
+- New navigation link: **Iceberg portfolio**.
+
+### Files to publish
+Upload the new `index.html` and `README.md` to your GitHub Pages repository, replacing the existing files. Keep your existing `James-Burton-CV.docx` in the repository root so the download link continues to work.
+
+### Public disclosure check
+The portfolio includes internal initiative identifiers and descriptions. Review employer confidentiality requirements before making the page public.
